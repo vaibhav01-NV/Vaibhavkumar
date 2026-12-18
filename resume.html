@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaibhav Kumar — Resume</title>
+  <link rel="stylesheet" href="./resume.css" />
+</head>
+<body>
+  <!-- Hidden automatically when exporting/printing to PDF -->
+  <div class="toolbar no-print">
+    <a href="./index.html" class="toolbar-link">&larr; Back to Portfolio</a>
+    <button type="button" class="toolbar-btn" onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <main class="resume-page">
+    <!-- 1. Name and Contact Information -->
+    <header class="resume-header">
+      <h1>Vaibhav Kumar</h1>
+      <p class="contact-line">
+        <a href="mailto:vaibhavk7181@gmail.com">vaibhavk7181@gmail.com</a>
+        <span aria-hidden="true"> | </span>
+        <a href="tel:+919149605200">+91 9149605200</a>
+        <br />
+        <a href="https://yourusername.github.io/portfolio">yourusername.github.io/portfolio</a>
+        <span aria-hidden="true"> | </span>
+        <a href="https://github.com/yourusername">github.com/yourusername</a>
+        <span aria-hidden="true"> | </span>
+        <a href="https://www.linkedin.com/in/vaibhav-kumar-9b42b4375/">linkedin.com/in/vaibhav-kumar-9b42b4375</a>
+      </p>
+    </header>
+
+    <!-- 2. Professional Summary -->
+    <section class="resume-section">
+      <h2>Professional Summary</h2>
+      <p class="summary-text">
+        Computer Science Engineering undergraduate specializing in Artificial Intelligence and Machine
+        Learning at UPES (Class of 2029) with practical software development experience in Python
+        and C. Built end-to-end applications covering PDF text extraction, structured dataset
+        processing with Pandas, FastAPI backends, and Streamlit interfaces, alongside foundational
+        coursework in machine learning and algorithm analysis. Ready to contribute to software
+        engineering, Python development, and AI/ML internship teams.
+      </p>
+    </section>
+
+    <!-- 3. Technical Skills -->
+    <section class="resume-section">
+      <h2>Technical Skills</h2>
+      <ul class="skills-list">
+        <li><strong>Programming Languages:</strong> Python, C, C++</li>
+        <li><strong>Libraries &amp; Frameworks:</strong> Pandas, NumPy, FastAPI, Streamlit, PDFPlumber</li>
+        <li>
+          <strong>AI/ML &amp; Technical Areas:</strong> Machine Learning Fundamentals (Linear
+          Regression, Classification, K-Means, Hierarchical Clustering, DBSCAN, Support Vector
+          Machines, Perceptron, Gradient Descent), Data Analysis, Data Processing, Resume Parsing,
+          Algorithm Design, Time Complexity Analysis
+        </li>
+        <li>
+          <strong>Development Tools:</strong> Visual Studio Code, Git, GitHub, macOS Terminal,
+          Python Virtual Environments (venv), Apple Clang
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. Projects -->
+    <section class="resume-section">
+      <h2>Projects</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>AI Resume Analyzer <span class="tech-stack">| Python, FastAPI, Streamlit, Pandas, PDFPlumber</span></h3>
+        </div>
+        <ul class="bullets">
+          <li>
+            Developed a Python-based resume analysis application to parse uploaded PDF resumes
+            using PDFPlumber and evaluate candidate profiles against role datasets.
+          </li>
+          <li>
+            Built a Streamlit user interface integrated with FastAPI backend endpoints for uploading
+            resumes and displaying resume scoring and job-role matching results.
+          </li>
+          <li>
+            Processed approximately 123,849 job records with Pandas across organized datasets
+            (<code>job_data.csv</code>, <code>analyst_jobs.csv</code>, <code>data_jobs.csv</code>,
+            <code>developer_jobs.csv</code>, and <code>software_jobs.csv</code>).
+          </li>
+          <li>
+            Configured local Python environments, resolved package dependencies, and debugged local
+            application execution.
+          </li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Food Rescue Optimizer <span class="tech-stack">| C, Python, Streamlit, Apple Clang (DAA Coursework)</span></h3>
+        </div>
+        <ul class="bullets">
+          <li>
+            Implemented a donor-to-NGO food allocation program in C (<code>food_rescue.c</code>)
+            compiled with Apple Clang as part of Design and Analysis of Algorithms (DAA) coursework.
+          </li>
+          <li>
+            Developed an interactive Streamlit dashboard (<code>App.py</code>) for handling donor
+            quantities and NGO requirements and presenting allocation tables.
+          </li>
+          <li>
+            Computed and displayed meals distributed, total model cost, and execution time in a
+            local Python virtual environment (sample test run: 30 meals distributed, 65 model cost,
+            0.000025s runtime).
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- 5. Internship Experience -->
+    <section class="resume-section">
+      <h2>Internship Experience</h2>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>NGO Intern &mdash; Child Help Foundation</h3>
+          <span class="entry-date">June 2025 &ndash; July 2025</span>
+        </div>
+        <ul class="bullets">
+          <li>
+            Conducted need-assessment research and assisted with school and community survey
+            activities.
+          </li>
+          <li>
+            Prepared structured surveys and questionnaires to support field data collection.
+          </li>
+          <li>
+            Researched POCSO awareness topics and compiled clear documentation, presentations, and
+            written reports.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- 6. Education -->
+    <section class="resume-section">
+      <h2>Education</h2>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>University of Petroleum and Energy Studies (UPES)</h3>
+          <span class="entry-date">Expected 2029</span>
+        </div>
+        <p class="edu-degree">
+          B.Tech in Computer Science Engineering (Specialization: Artificial Intelligence &amp; Machine Learning)
+        </p>
+        <p class="edu-coursework">
+          <strong>Relevant Coursework:</strong> Machine Learning, Design and Analysis of Algorithms,
+          Computer Networks, Operating Systems, Computer Organization
+        </p>
+        <!-- Optional: Uncomment below only if an application portal explicitly requires CGPA or Class X/XII scores.
+        <p class="edu-coursework">CGPA: 6.5+ | Class XII: 62.4% | Class X: 73%</p>
+        -->
+      </article>
+    </section>
+
+    <!-- 7. Certifications and Extracurricular Activities -->
+    <section class="resume-section">
+      <h2>Certifications &amp; Extracurricular Activities</h2>
+      <ul class="bullets">
+        <li><strong>NCC &lsquo;A&rsquo; Certificate Holder:</strong> Completed National Cadet Corps training emphasizing teamwork and discipline.</li>
+        <li><strong>Football Goalkeeper:</strong> Competitive playing experience through Class 10.</li>
+        <li><strong>Leadership Focus:</strong> Strong interest in defence services and leadership-oriented activities.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
